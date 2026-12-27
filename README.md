@@ -1,9 +1,7 @@
 <h1 align="center">Hi, I'm Shivansh Varshney</h1>
 <h3 align="center">A passionate full stack developer from India</h3>
 
-- 🔭 I’m currently working on [Alesyn](https://alesyn.com/)
-
-- 👨‍💻 All of my projects are available at [Portfolio](https://www.shivanshvarshney.tech/)
+- 🔭 I’m currently working on Myself.
 
 - 💬 Ask me about **Python, JavaScript, Django, React, React Native.**
 
